@@ -1,57 +1,34 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" width="100%" alt="Dilmurod (Dima091). I build voice assistants that speak Uzbek.">
-</picture>
+<img src="assets/hero.svg" width="100%" alt="Dilmurod. My apps speak Uzbek.">
 
-I'm a computer engineering student in Uzbekistan. I build Android apps you can talk to in Uzbek and Russian, and I test them on my own recorded speech.
+Computer engineering student in Uzbekistan. I build Android apps you can talk to in **Uzbek** and **Russian**, and I test them on my own voice.
 
-<a href="https://github.com/Dima091-creator/lexsim-ai">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lexsim-dark.png">
-  <img src="assets/lexsim-light.png" width="100%" alt="LexSim AI: know your rights, just ask out loud. Two app screens.">
-</picture>
-</a>
+<a href="https://github.com/Dima091-creator/lexsim-ai"><img src="assets/lexsim.svg" width="100%" alt="LexSim AI. No salary for 3 weeks? Know your rights!"></a>
 
-### [LexSim AI](https://github.com/Dima091-creator/lexsim-ai)
+### [LexSim AI](https://github.com/Dima091-creator/lexsim-ai): tell it what happened, hear your rights
 
-You describe a problem, such as unpaid wages or a rent increase, and the assistant Madina explains your rights in plain language and links the article on lex.uz.
+Madina, the assistant, answers in plain language and links the article on lex.uz.
 
-- Searches 89 acts and 10,371 articles of Uzbek law stored in the app
-- Recognises Uzbek speech offline. On my 20 test questions, word errors fell from 82% with cloud Whisper to 24%
+- **10,371 articles** from 89 acts of Uzbek law, stored in the app
+- **82% → 24%** word errors in Uzbek speech, on my 20 test questions, after moving from cloud Whisper to an offline model
 - Working demo. A lawyer has not reviewed the answers yet
 
 `Kotlin` `Jetpack Compose` `SQLite` `Zipformer` `Groq`
 
-<a href="https://github.com/Dima091-creator/Sofi">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sofi-dark.png">
-  <img src="assets/sofi-light.png" width="100%" alt="Sofi: a voice assistant with a face, living on an Android tablet.">
-</picture>
-</a>
+<a href="https://github.com/Dima091-creator/Sofi"><img src="assets/sofi.svg" width="100%" alt="Sofi. 10-minute timer? Set, I checked."></a>
 
-### [Sofi](https://github.com/Dima091-creator/Sofi)
+### [Sofi](https://github.com/Dima091-creator/Sofi): my voice assistant with a face
 
-My personal voice assistant for a tablet, in Uzbek, Russian and English. She sets timers, controls music, opens apps and keeps notes, and she says "done" only after checking that it worked. Her interface is drawn as a manga page. LexSim AI runs on her voice core.
+She lives on my tablet and speaks Uzbek, Russian and English. Timers, music, apps, notes. She says "done" only after checking that it worked. LexSim AI runs on her voice core.
 
-`Java` `Android Canvas` `Python` `Offline speech recognition`
+`Java` `Android Canvas` `Python`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/web-dark.png">
-  <img src="assets/web-light.png" width="100%" alt="Screens of FocusTimer, CoinTracker, Skill Tree and TaskFlow">
-</picture>
+### Click a panel to open it
 
-### Web projects
+<p>
+<a href="https://dima091-creator.github.io/FocusTimer/"><img src="assets/focustimer.svg" width="49%" alt="FocusTimer: Pomodoro timer with statistics"></a>
+<a href="https://dima091-creator.github.io/CoinTracker/"><img src="assets/cointracker.svg" width="49%" alt="CoinTracker: crypto prices and portfolio"></a>
+<a href="https://dima091-creator.github.io/Developer-Skill-Tre/"><img src="assets/devskilltree.svg" width="49%" alt="Skill Tree: skill map for frontend developers"></a>
+<a href="https://dima091-creator.github.io/taskflow/"><img src="assets/taskflow.svg" width="49%" alt="TaskFlow: task manager"></a>
+</p>
 
-Plain JavaScript, no frameworks. Each one opens in the browser.
-
-| Project | What it does | |
-|---|---|---|
-| **FocusTimer** | Pomodoro timer with daily and weekly statistics | [Open](https://dima091-creator.github.io/FocusTimer/) · [Code](https://github.com/Dima091-creator/FocusTimer) |
-| **CoinTracker** | Crypto prices, converter and a personal portfolio | [Open](https://dima091-creator.github.io/CoinTracker/) · [Code](https://github.com/Dima091-creator/CoinTracker) |
-| **Skill Tree** | A game-style skill map for frontend developers | [Open](https://dima091-creator.github.io/Developer-Skill-Tre/) · [Code](https://github.com/Dima091-creator/Developer-Skill-Tre) |
-| **TaskFlow** | Task manager with priorities and deadlines | [Open](https://dima091-creator.github.io/taskflow/) · [Code](https://github.com/Dima091-creator/taskflow) |
-
----
-
-**RU** Делаю голосовых ассистентов, которые понимают узбекский и русский.<br>
-**UZ** Oʻzbek va rus tillarini tushunadigan ovozli yordamchilar yarataman.
+Plain JavaScript, no frameworks. Code: [FocusTimer](https://github.com/Dima091-creator/FocusTimer) · [CoinTracker](https://github.com/Dima091-creator/CoinTracker) · [Skill Tree](https://github.com/Dima091-creator/Developer-Skill-Tre) · [TaskFlow](https://github.com/Dima091-creator/taskflow)
