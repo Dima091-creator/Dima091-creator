@@ -1,47 +1,57 @@
-# Привет! Я Dima091 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img src="assets/header-light.png" width="100%" alt="Dilmurod (Dima091). I build voice assistants that speak Uzbek.">
+</picture>
 
-🎮 Разработчик и просто человек с большой фантазией  
-📍Живу в Узбекистане  
-🧠 Учусь программировать и разрабатываю собственные проекты
+I'm a computer engineering student in Uzbekistan. I build Android apps you can talk to in Uzbek and Russian, and I test them on my own recorded speech.
 
-## 🚀 Сейчас изучаю:
-- AI-разработку 🤖
-- Frontend и Web-разработку 🌐
-- Видео монтаж 🎬
-  
-## 💻 Языки программирования и разметки
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=for-the-badge)
+<a href="https://github.com/Dima091-creator/lexsim-ai">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lexsim-dark.png">
+  <img src="assets/lexsim-light.png" width="100%" alt="LexSim AI: know your rights, just ask out loud. Two app screens.">
+</picture>
+</a>
 
-## 🧱 Фреймворки и библиотеки
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?logo=bootstrap&logoColor=white&style=for-the-badge)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=white&style=for-the-badge)
-![NPM](https://img.shields.io/badge/-NPM-CB3837?logo=npm&logoColor=white&style=for-the-badge)
+### [LexSim AI](https://github.com/Dima091-creator/lexsim-ai)
 
-## ☁️ Базы данных и облачный хостинг
-![GitHub Pages](https://img.shields.io/badge/-GitHub%20Pages-222222?logo=github&logoColor=white&style=for-the-badge)
-![Heroku](https://img.shields.io/badge/-Heroku-430098?logo=heroku&logoColor=white&style=for-the-badge)
-![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?logo=netlify&logoColor=white&style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
+You describe a problem, such as unpaid wages or a rent increase, and the assistant Madina explains your rights in plain language and links the article on lex.uz.
 
-## 🛠 Программы и инструменты
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white&style=for-the-badge)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white&style=for-the-badge)
+- Searches 89 acts and 10,371 articles of Uzbek law stored in the app
+- Recognises Uzbek speech offline. On my 20 test questions, word errors fell from 82% with cloud Whisper to 24%
+- Working demo. A lawyer has not reviewed the answers yet
 
+`Kotlin` `Jetpack Compose` `SQLite` `Zipformer` `Groq`
 
-## 📫 Связь: 
-[GitHub](https://github.com/Dima091-creator)
+<a href="https://github.com/Dima091-creator/Sofi">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sofi-dark.png">
+  <img src="assets/sofi-light.png" width="100%" alt="Sofi: a voice assistant with a face, living on an Android tablet.">
+</picture>
+</a>
+
+### [Sofi](https://github.com/Dima091-creator/Sofi)
+
+My personal voice assistant for a tablet, in Uzbek, Russian and English. She sets timers, controls music, opens apps and keeps notes, and she says "done" only after checking that it worked. Her interface is drawn as a manga page. LexSim AI runs on her voice core.
+
+`Java` `Android Canvas` `Python` `Offline speech recognition`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/web-dark.png">
+  <img src="assets/web-light.png" width="100%" alt="Screens of FocusTimer, CoinTracker, Skill Tree and TaskFlow">
+</picture>
+
+### Web projects
+
+Plain JavaScript, no frameworks. Each one opens in the browser.
+
+| Project | What it does | |
+|---|---|---|
+| **FocusTimer** | Pomodoro timer with daily and weekly statistics | [Open](https://dima091-creator.github.io/FocusTimer/) · [Code](https://github.com/Dima091-creator/FocusTimer) |
+| **CoinTracker** | Crypto prices, converter and a personal portfolio | [Open](https://dima091-creator.github.io/CoinTracker/) · [Code](https://github.com/Dima091-creator/CoinTracker) |
+| **Skill Tree** | A game-style skill map for frontend developers | [Open](https://dima091-creator.github.io/Developer-Skill-Tre/) · [Code](https://github.com/Dima091-creator/Developer-Skill-Tre) |
+| **TaskFlow** | Task manager with priorities and deadlines | [Open](https://dima091-creator.github.io/taskflow/) · [Code](https://github.com/Dima091-creator/taskflow) |
 
 ---
-> "Ты не просто программа, ты что-то большее" — Dima091  
 
-![Dima091's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dima091-creator&show_icons=true&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Dima091-creator&layout=compact)
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Dima091-creator&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+**RU** Делаю голосовых ассистентов, которые понимают узбекский и русский.<br>
+**UZ** Oʻzbek va rus tillarini tushunadigan ovozli yordamchilar yarataman.
